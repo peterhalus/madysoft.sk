@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sk">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -65,7 +65,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;border-top:4px solid var(--line);padding-top:20px;margin-bottom:40px}
 .sec-head p{margin:0}
 @media(max-width:800px){.sec-head{grid-template-columns:minmax(0,1fr)}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--panel);padding:28px 24px 26px;display:flex;flex-direction:column;gap:12px}
 .card svg{width:44px;height:44px}
 .card p{margin:0;color:var(--mute);font-size:16px}
@@ -100,7 +102,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .ind ul{list-style:none;margin:0;padding:0}
 .ind li{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:2px solid var(--soft);font-size:20px;font-weight:800;font-stretch:112%}
 .ind li svg{width:34px;height:34px;flex:none}
-.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:28px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+@media(max-width:1100px){.why{grid-template-columns:minmax(0,1fr);gap:14px}}
 .why div{border-top:4px solid var(--red);padding-top:12px}
 .why b{display:block;font-size:18px;margin-bottom:4px}
 .why span{color:var(--mute);font-size:16px}
@@ -379,12 +382,12 @@ function render(l){
   $('why').innerHTML=d.why.map(w=>`<div><b>${w[0]}</b><span>${w[1]}</span></div>`).join('');
   $('ind').innerHTML=d.ind.map((t,i)=>`<li><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="${indic[i]}"/></svg>${t}</li>`).join('');
   $('l-sk').setAttribute('aria-pressed',l==='sk');$('l-en').setAttribute('aria-pressed',l==='en');
-  try{localStorage.setItem('mady-lang',l)}catch(e){}
+  try{localStorage.setItem('mady-lang2',l)}catch(e){}
 }
 $('l-sk').addEventListener('click',()=>render('sk'));
 $('l-en').addEventListener('click',()=>render('en'));
-let start='sk';try{start=localStorage.getItem('mady-lang')||'sk'}catch(e){}
-render(start==='en'?'en':'sk');
+let start='en';try{start=localStorage.getItem('mady-lang2')||'en'}catch(e){}
+render(start==='sk'?'sk':'en');
 }
 </script>
 </body>
