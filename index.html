@@ -3,7 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Madysoft web</title>
+<title>MadySoft | Custom software development</title>
+<meta name="description" content="MadySoft – custom web and mobile applications, backend and frontend development and IT consulting. 15+ years of experience in banking, telecommunications and aviation. Bratislava, Slovakia.">
+<link rel="canonical" href="https://madysoft.sk/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#e4002b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MadySoft">
+<meta property="og:url" content="https://madysoft.sk/">
+<meta property="og:title" content="MadySoft | Custom software development">
+<meta property="og:description" content="Custom web and mobile applications, backend and frontend development and IT consulting. 15+ years of experience.">
+<meta property="og:image" content="https://madysoft.sk/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="sk_SK">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MadySoft s. r. o.","url":"https://madysoft.sk/","logo":"https://madysoft.sk/icon-512.png","email":"peter.halus@madysoft.sk","telephone":"+421904262605","vatID":"SK2121156598","address":{"@type":"PostalAddress","streetAddress":"Pri Hrubej lúke 3592/5","postalCode":"841 02","addressLocality":"Bratislava","addressCountry":"SK"},"founder":{"@type":"Person","name":"Peter Haluš"}}</script>
 <meta name="claude:search" content="Webová stránka softvérovej firmy MadySoft. Predstavuje služby vývoja aplikácií na mieru, backend, frontend a konzultácie, postup spolupráce, technológie, skúsenosti z odvetví a kontakt. Čistý švajčiarsky štýl v bielej, čiernej a signálnej červenej, s ilustrovaným diagramom architektúry aplikácie. Prepínanie slovenčina a angličtina.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +51,8 @@ p{margin:0 0 1em;max-width:66ch}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:4px solid var(--line)}
 .nav{display:flex;align-items:center;gap:20px;max-width:1240px;margin-inline:auto;padding:10px max(5vw,16px)}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-stretch:112%;font-size:20px;text-decoration:none}
-.logo i{width:28px;height:28px;background:var(--red);display:grid;place-items:center;color:#fff;font-style:normal;font-size:16px}
+.logo img{width:28px;height:28px;display:block}
+.skip{position:absolute;left:-9999px;top:8px;z-index:9;background:var(--red);color:#fff;padding:10px 16px;font-weight:800}.skip:focus{left:16px}
 .links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 .links a{text-decoration:none;padding:10px 12px;font-weight:600;font-size:15px}
 .links a:hover{color:var(--red)}
@@ -134,10 +155,11 @@ footer{border-top:4px solid var(--line)}
 </style>
 </head>
 <body>
+<a class="skip" href="#top" data-k="sk0">Preskočiť na obsah</a>
 
 <header>
   <nav class="nav" aria-label="Hlavná navigácia">
-    <a class="logo" href="#top"><i>M</i>MadySoft</a>
+    <a class="logo" href="#top" aria-label="MadySoft"><img src="favicon.svg" alt="" width="28" height="28">MadySoft</a>
     <div class="links">
       <a href="#sluzby" data-k="n1">Služby</a>
       <a href="#postup" data-k="n2">Ako pracujem</a>
@@ -366,7 +388,7 @@ const I={
  why:[['One person, the whole solution','The database, API and interface are designed by the same person, so everything fits together.'],['Code you own','You get the source code and documentation. You are not locked in to me.'],['Long‑term partnership','I do not disappear after launch. Maintenance and further development come as standard.']],
  ind:['Banking','Telecommunications','Aviation']}
 };
-const T={en:{n1:'Services',n2:'How I work',n3:'Technology',n4:'About',n5:'Contact',h0:'Available for new projects',h1:'Custom software that does exactly what your business needs.',h2:'I am a full‑stack developer with many years in IT. I design, build and deploy web and mobile applications from the database to the user interface, and look after them once they are live.',h3:'Discuss your project',h4:'What I can do',f1:'years in IT',f2:'the whole solution from one person',f3:'talk directly to the developer',s0:'Services',s1:'From the first idea to a finished application in production. I can deliver the whole solution or strengthen your existing team.',p0:'How I work',p1:'A clear process, regular demos and no surprises on the invoice. You always know where your project stands.',t0:'Technology',t1:'Proven, long‑supported tools. I pick them to suit the project, not the trend.',a0:'Hi, I am',a1:'For more than 15 years I have worked as a backend and frontend developer. I have built systems where reliability, security and data matter, and I enjoy polishing the details of interfaces people use every day.',a4:'years of software development experience',a5:'Industries I have worked in',a3:'Through my company MadySoft I help companies and entrepreneurs turn processes that live in spreadsheets and e‑mails into an application that saves them time. You talk to me directly, with no middlemen and nothing lost in translation.',c0:'Have an idea for an app? Let us talk it through.',c1:'Send me an e‑mail or give me a call and tell me briefly what you need. I will reply within one working day, and the first consultation is free.',c2:'Phone',c3:'Company details',c3a:'Company',c3b:'Registered office',c4:'Company ID',c5:'Tax ID',c6:'VAT ID',c8:'Send an e‑mail',c9:'Call me',ft:'Custom web and mobile application development · Bratislava',g1:'app.yourcompany.com',g2:'Orders',g3:'This month',g4:'1,284',g5:'Open',g6:'Delivered',g7:'96%',g8:'Today',g9:'Confirm',g10:'Mobile app',g11:'Application architecture: web and mobile, Spring Boot API, PostgreSQL and Docker'}};
+const T={en:{n1:'Services',n2:'How I work',n3:'Technology',n4:'About',n5:'Contact',h0:'Available for new projects',h1:'Custom software that does exactly what your business needs.',h2:'I am a full‑stack developer with many years in IT. I design, build and deploy web and mobile applications from the database to the user interface, and look after them once they are live.',h3:'Discuss your project',h4:'What I can do',f1:'years in IT',f2:'the whole solution from one person',f3:'talk directly to the developer',s0:'Services',s1:'From the first idea to a finished application in production. I can deliver the whole solution or strengthen your existing team.',p0:'How I work',p1:'A clear process, regular demos and no surprises on the invoice. You always know where your project stands.',t0:'Technology',t1:'Proven, long‑supported tools. I pick them to suit the project, not the trend.',a0:'Hi, I am',a1:'For more than 15 years I have worked as a backend and frontend developer. I have built systems where reliability, security and data matter, and I enjoy polishing the details of interfaces people use every day.',a4:'years of software development experience',a5:'Industries I have worked in',a3:'Through my company MadySoft I help companies and entrepreneurs turn processes that live in spreadsheets and e‑mails into an application that saves them time. You talk to me directly, with no middlemen and nothing lost in translation.',c0:'Have an idea for an app? Let us talk it through.',c1:'Send me an e‑mail or give me a call and tell me briefly what you need. I will reply within one working day, and the first consultation is free.',c2:'Phone',c3:'Company details',c3a:'Company',c3b:'Registered office',c4:'Company ID',c5:'Tax ID',c6:'VAT ID',c8:'Send an e‑mail',c9:'Call me',ft:'Custom web and mobile application development · Bratislava',sk0:'Skip to content',g1:'app.yourcompany.com',g2:'Orders',g3:'This month',g4:'1,284',g5:'Open',g6:'Delivered',g7:'96%',g8:'Today',g9:'Confirm',g10:'Mobile app',g11:'Application architecture: web and mobile, Spring Boot API, PostgreSQL and Docker'}};
 const indic=['M4 13 17 5l13 8z M7 13v13 M13 13v13 M21 13v13 M27 13v13 M4 29h26','M17 30V12 M11 30l6-18 6 18 M9 6a11 11 0 0 1 16 0 M5 2a16 16 0 0 1 24 0','M3 19l26-10c2-1 4 1 2 3L10 22H6z M14 15 9 6h4l8 6 M12 21l2 8h3l3-10'];
 const icons=I.sk.svc.map(s=>s[3]);
 const $=id=>document.getElementById(id);
@@ -374,7 +396,7 @@ const sk={};document.querySelectorAll('[data-k]').forEach(e=>sk[e.dataset.k]=e.t
 T.sk=sk;
 let lang='sk';
 function render(l){
-  lang=l;const d=I[l];document.documentElement.lang=l;
+  lang=l;const d=I[l];document.documentElement.lang=l;document.title=l==='sk'?'MadySoft | Vývoj softvéru na mieru':'MadySoft | Custom software development';
   document.querySelectorAll('[data-k]').forEach(e=>{const v=T[l][e.dataset.k];if(v)e.textContent=v});
   $('svc').innerHTML=d.svc.map((s,i)=>`<article class="card"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="${icons[i]}"/><circle cx="38" cy="6" r="4" fill="#e4002b" stroke="none"/></svg><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map(t=>`<li>${t}</li>`).join('')}</ul></article>`).join('');
   $('steps').innerHTML=d.steps.map((s,i)=>`<div class="step"><div class="n">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
